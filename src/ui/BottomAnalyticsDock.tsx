@@ -162,7 +162,12 @@ export function BottomAnalyticsDock() {
             <BarChart data={barData} margin={{ top: 8, right: 4, left: -28, bottom: 0 }}>
               <CartesianGrid stroke="rgba(52,211,153,0.07)" vertical={false} />
               <XAxis dataKey="name" tick={{ fontSize: 8.5, fill: '#7A9990' }} tickLine={false} axisLine={false} />
-              <YAxis domain={[0, 100]} tick={{ fontSize: 8.5, fill: '#7A9990' }} tickLine={false} axisLine={false} />
+              <YAxis
+                domain={[0, (dataMax: number) => (dataMax <= 35 ? Math.max(10, Math.ceil(dataMax * 1.3)) : 100)]}
+                tick={{ fontSize: 8.5, fill: '#7A9990' }}
+                tickLine={false}
+                axisLine={false}
+              />
               <Tooltip
                 contentStyle={{
                   backgroundColor: 'rgba(6,14,12,0.96)',

@@ -32,7 +32,7 @@ export function App() {
       {mainTab === 'command' && (
         <main className="flex flex-1 min-h-0 flex-col gap-2.5 p-2.5 bg-bg overflow-hidden">
           {/* Upper Section: Framed 3D QPU Viewport + Right 3-Card Telemetry Stack */}
-          <div className="flex flex-1 min-h-0 gap-2.5">
+          <div className="flex flex-1 min-h-0 gap-2.5 overflow-hidden">
             <div className="cmd-card relative flex-1 min-w-0 overflow-hidden">
               <div
                 className="pointer-events-none absolute inset-0 z-0"
@@ -51,7 +51,7 @@ export function App() {
               </div>
             </div>
 
-            <div className="w-[318px] shrink-0 min-h-0">
+            <div className="flex h-full w-[318px] shrink-0 flex-col min-h-0 overflow-hidden">
               <RightTelemetryColumn />
             </div>
           </div>
