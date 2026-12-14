@@ -1,0 +1,9 @@
+{
+  "title": "QAgent Studio Large-Scale Quantum Transpilation, Fault & ZNE Benchmarks",
+  "id": "qagent-studio/quantum-transpilation-zne-benchmarks",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ]
+}

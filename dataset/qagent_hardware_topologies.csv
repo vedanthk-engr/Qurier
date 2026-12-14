@@ -1,0 +1,20 @@
+topology_id,topology_name,n_qubits,edge_index,pad_u,pad_v,coupler_error_rate,coupler_duration_ns,single_qubit_error,readout_error,t1_us,t2_us
+linear-4,Linear-4,4,0,0,1,0.009,280,0.001,0.014,120,85
+linear-4,Linear-4,4,1,1,2,0.014,320,0.001,0.014,120,85
+linear-4,Linear-4,4,2,2,3,0.01,290,0.001,0.014,120,85
+t-grid-5,T-Grid 5Q,5,0,0,1,0.008,260,0.0009,0.012,140,95
+t-grid-5,T-Grid 5Q,5,1,1,2,0.011,300,0.0009,0.012,140,95
+t-grid-5,T-Grid 5Q,5,2,2,3,0.015,340,0.0009,0.012,140,95
+t-grid-5,T-Grid 5Q,5,3,1,4,0.009,270,0.0009,0.012,140,95
+ring-5,Cryo-Ring 5Q,5,0,0,1,0.008,260,0.001,0.013,130,90
+ring-5,Cryo-Ring 5Q,5,1,1,2,0.012,300,0.001,0.013,130,90
+ring-5,Cryo-Ring 5Q,5,2,2,3,0.036,460,0.001,0.013,130,90
+ring-5,Cryo-Ring 5Q,5,3,3,4,0.009,275,0.001,0.013,130,90
+ring-5,Cryo-Ring 5Q,5,4,4,0,0.01,285,0.001,0.013,130,90
+heavy-hex-6,Hex-Bridge 6Q,6,0,0,1,0.007,250,0.0008,0.011,155,105
+heavy-hex-6,Hex-Bridge 6Q,6,1,1,2,0.018,340,0.0008,0.011,155,105
+heavy-hex-6,Hex-Bridge 6Q,6,2,3,4,0.009,270,0.0008,0.011,155,105
+heavy-hex-6,Hex-Bridge 6Q,6,3,4,5,0.008,260,0.0008,0.011,155,105
+heavy-hex-6,Hex-Bridge 6Q,6,4,0,3,0.011,290,0.0008,0.011,155,105
+heavy-hex-6,Hex-Bridge 6Q,6,5,1,4,0.032,430,0.0008,0.011,155,105
+heavy-hex-6,Hex-Bridge 6Q,6,6,2,5,0.01,280,0.0008,0.011,155,105
